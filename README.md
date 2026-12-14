@@ -3,7 +3,7 @@
 
 ## UniDTA-Gen
 <div align="center">  
-<img src="model.png" width="800">
+<img src="model.pdf" width="800">
 </div>
 
 ## Setup
